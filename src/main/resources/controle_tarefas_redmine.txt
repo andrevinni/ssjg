@@ -1,0 +1,23 @@
+1) Testabilidades refeitas/revisadas devido às atualizações nos documentos:
+
+#59154 (Pronta): Elaborar HU-025-Decolar UM 
+#59246 (Pronta): Elaborar HU-026-Atracar UM 
+#59397 (Pronta): Elaborar HU-031-Interceptar Lat_Long 
+#59464 (Pronta): Elaborar HU-032-Aplicar Consulta Espacial 
+#59582 (Pronta): Elaborar HU-033-Cacular Distância no Mapa 
+#59647 (Pronta): Elaborar HU-035-Exibir Nome do Elemento no Símbolo 
+#59824 (Pronta): Elaborar HU-039-Incorporar UM 
+#59831 (Pronta): Elaborar HU-040-Patrulhar Área 
+
+2) Testabilidades concluídas para 1ª versão dos documentos:
+
+#59931 (Pronta): Elaborar HU-042-Liberar UM com Identificação 
+#59989 (Pronta): Elaborar HU-045-Orbitar em relação a Posição Atual uma UM 
+#60185 (Pronta): Elaborar HU-046-Criar Ponto em Posição Lat_Long 
+
+3) Testabilidades não realizadas devido à ausência dos documentos pertinentes anexos:
+
+#58267 (Não Iniciada): Elaborar HU-xxx-Incluir Configurações do Jogo 
+#59361 (Iniciada): Elaborar HU-030-Configurar Função Jogador 
+#59602 (Iniciada): Elaborar HU-034-Salvar Visualização do Mapa 
+#59744 (Iniciada): Elaborar HU-Identificar Elemento selecionado no mapa
