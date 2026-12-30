@@ -1,0 +1,101 @@
+<div class="modal-comando-header">
+  <h2>Comandos</h2>
+  <button class="modal-close-btn">✕</button>
+</div>
+<div class="modal-comando-body">
+  <div class="form-group">
+    <label>Comando</label>
+    <div class="ss-wrapper">
+      <div class="ss-field">
+        <input
+          class="ss-input"
+          placeholder="Associar (ASS)"
+          autocomplete="off"
+          type="text"
+          value="Associar (ASS)"
+        /><button type="button" class="ss-arrow" tabindex="-1">
+          <svg
+            viewBox="0 0 24 24"
+            width="14"
+            height="14"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+          >
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="form-group">
+    <label>Variação</label
+    ><select>
+      <option value="">Selecione uma variação</option>
+      <option value="3">ASSOC_PLATAFORMA</option>
+    </select>
+  </div>
+  <div class="form-group">
+    <label>UM<span class="obrigatorio"> *</span></label>
+    <div class="radio-group">
+      <label class="radio-option"
+        ><input type="radio" value="selecionar" checked="" /><span
+          class="radio-dot"
+        ></span
+        >Usar UM existente</label
+      ><label class="radio-option"
+        ><input type="radio" value="criar" /><span class="radio-dot"></span
+        >Criar UM</label
+      >
+    </div>
+  </div>
+  <div class="form-group">
+    <label>Nome da UM</label
+    ><input
+      placeholder="Ex: UM_202"
+      style="text-transform: uppercase"
+      type="text"
+      value="201"
+    />
+    <p
+      class="loading-parametros"
+      style="color: rgb(74, 144, 217); margin-top: 4px"
+    >
+      Símbolo gerado a partir da primeira plataforma selecionada
+    </p>
+  </div>
+  <div class="form-group">
+    <label>Plataformas<span class="obrigatorio"> *</span></label
+    ><select>
+      <option value="">Selecione uma plataforma</option>
+      <option value="80">PA_103 — AZUL</option>
+      <option value="197">PA_TESTE_01 — AZUL</option>
+      <option value="198">PA_TESTE_POUSADA_01 — AZUL</option>
+      <option value="206">TESTE_AER_A — AZUL</option>
+      <option value="207">TESTE_AER_B — AZUL</option>
+    </select>
+    <div class="plataformas-selecionadas">
+      <span class="plataforma-tag">PS_105<button type="button">✕</button></span>
+    </div>
+  </div>
+  <div class="form-group">
+    <label>Tipo de Execução</label>
+    <div class="radio-group">
+      <label class="radio-option"
+        ><input type="radio" value="imediato" checked="" /><span
+          class="radio-dot"
+        ></span
+        >Imediato</label
+      ><label class="radio-option" style="opacity: 0.4; cursor: not-allowed"
+        ><input disabled="" type="radio" value="futuro" /><span
+          class="radio-dot"
+        ></span
+        >Futuro</label
+      >
+    </div>
+  </div>
+</div>
+<div class="modal-comando-footer">
+  <button class="btn-cancelar">Cancelar</button
+  ><button class="btn-enviar">Enviar Comando</button>
+</div>
