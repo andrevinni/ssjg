@@ -4,7 +4,7 @@ describe("SSGN -> SSJG", () => {
 
     cy.loginSSJG();
 
-    cy.visit("http://localhost:5173/home");
+    cy.visit("http://10.7.240.7/carimbo/mapa/1/1");
 
     cy.fixture("comandos-ssgn.json").then((dados) => {
 
